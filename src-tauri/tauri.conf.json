@@ -14,6 +14,8 @@
       {
         "label": "main",
         "title": "HayyaCat",
+        "x": 1650,
+        "y": 830,
         "width": 240,
         "height": 190,
         "resizable": false,
