@@ -53,6 +53,10 @@ body,
   transform: scaleY(0.94);
 }
 
+.hayya-cat-container.alert-bounce {
+  animation: hayya-alert 1.1s ease-in-out infinite;
+}
+
 .hayya-cat-avatar,
 .hayya-cat {
   max-width: 100%;
@@ -79,6 +83,16 @@ body,
   }
   50% {
     transform: translateY(-2px) scale(1.02);
+  }
+}
+
+@keyframes hayya-alert {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.03);
   }
 }
 
